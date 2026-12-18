@@ -12,8 +12,8 @@ def main():
     # Create overlapping chunks
     chunks = create_chunks(
         documents,
-        chunk_size=500,
-        overlap=50
+        chunk_size=800,
+        overlap=150
     )
     print(f"Created chunks: {len(chunks)}")
 
